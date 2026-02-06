@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cellphone</title>
+
+  <!-- Fuente opcional -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Aquí se agrega de la etiqueta -->
+  <link rel="icon" type="image/x-icon" href="icon.png">
+
+  <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      background: linear-gradient(180deg, #0d3b66, #2fa6de);
+      color: #fff;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px; /* ancho tipo móvil */
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Logo */
+    .logo {
+      width: 110px;
+      margin: 20px auto 10px;
+    }
+
+    .logo img {
+      width: 100%;
+      height: auto;
+    }
+
+    /* Portada */
+    .cover {
+      margin: 15px 0 25px;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .cover img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Links */
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .link-btn {
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(6px);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 500;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .link-btn:hover {
+      background: rgba(255,255,255,0.25);
+      transform: scale(1.02);
+    }
+
+    /* Footer opcional */
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <!-- Reemplaza con tu logo -->
+      <img src="logoCredicell.png" alt="Logo" />
+    </div>
+
+    <!-- Imagen de portada -->
+    <div class="cover">
+      <!-- Reemplaza con tu imagen -->
+      <img src="portada.jpg" alt="Portada" />
+    </div>
+
+    <!-- Enlaces -->
+    <div class="links">
+      <h3>Tienda física de celulares, televisores y accesorios.</h3>
+      <a target="_blank" href="https://www.facebook.com/cellphone.ecu" class="link-btn">📘 Facebook</a> 
+      <a target="_blank" href="https://www.instagram.com/cellphone.ecu" class="link-btn">📸 Instagram</a>
+      <a target="_blank" href="https://www.tiktok.com/@cellphone.ecu" class="link-btn">🎵 TikTok</a>
+      <a target="_blank" href="https://wa.me/593991678876" class="link-btn">💬 WhatsApp</a>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      © 2026 · Cellphone
+    </div>
+
+  </div>
+
+</body>
+</html>
